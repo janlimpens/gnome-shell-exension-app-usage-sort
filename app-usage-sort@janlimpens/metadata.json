@@ -1,0 +1,8 @@
+{
+  "uuid": "app-usage-sort@janlimpens",
+  "name": "App Usage Sort",
+  "description": "Sorts app search results by combined recency and frequency of use",
+  "version": 1,
+  "shell-version": ["47", "48", "49"],
+  "url": "https://github.com/janlimpens/app-usage-sort"
+}
